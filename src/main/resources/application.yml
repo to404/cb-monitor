@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: CB-monitor
+server:
+  port: 48091
+logging:
+  level:
+    org.openqa.selenium.devtools.Connection: warn
+
